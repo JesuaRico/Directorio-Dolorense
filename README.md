@@ -16,10 +16,10 @@
 ## Ronda 2
 ### R2_Rojo
 ![r2_rojo](Capturas/r2_rojo.png)
-### R2_Verde
-![r2_verde](Capturas/r2_verde.png)
 
 ## Ronda 3
+### R3_Rojo
+![r3_rojo](Capturas/r3_rojo.png)
 ### R3_Verde
 ![r3_verde](Capturas/r3_verde.png)
 
